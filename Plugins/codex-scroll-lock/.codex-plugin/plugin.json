@@ -1,0 +1,14 @@
+{
+  "name": "codex-scroll-lock",
+  "version": "1.2.0",
+  "description": "在本机 Codex 中先暂停自动下滚，内容足够时再对齐本轮问题。普通 Chat 保持原样。",
+  "author": {
+    "name": "本机阅读工具"
+  },
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Codex 阅读锁",
+    "shortDescription": "先暂停跟随，再按可用空间对齐问题。",
+    "longDescription": "只识别 Mac 桌面版前台 Codex 会话。先轻微上滚，再根据实际空余距离移动到问题开头。滚动或点击可接管。只在本机保留最新状态，不保存正文。"
+  }
+}

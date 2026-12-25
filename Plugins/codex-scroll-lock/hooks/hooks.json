@@ -1,0 +1,17 @@
+{
+  "description": "Codex 阅读锁 · 只在前台 Codex 会话中先暂停跟随，再对齐本轮问题",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/bin/cat >/dev/null && exec \"$PLUGIN_ROOT/bin/scroll-lock\" --hold-codex",
+            "async": true,
+            "timeout": 600
+          }
+        ]
+      }
+    ]
+  }
+}
